@@ -1,0 +1,38 @@
+/*public style*/
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --mainColor:#FB2E86;
+    --titleFont:Josefin Sans;
+    --textFont:Lato;
+    --titleColor:#151875;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+}
+.container{
+    width: 75%;
+    margin: auto;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.row1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.active{
+    color: var(--mainColor)  !important;
+}
+.border-0{
+    border: 0;
+}
